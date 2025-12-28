@@ -1,0 +1,18 @@
+# Compiled class files
+target/
+
+# IDE files
+*.iml
+.idea/
+
+# Log files
+*.log
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# OS files
+.DS_Store
+
